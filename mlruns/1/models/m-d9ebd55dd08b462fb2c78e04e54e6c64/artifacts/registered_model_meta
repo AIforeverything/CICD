@@ -1,0 +1,2 @@
+model_name: LRModelWithScalingPipeline
+model_version: '1'
